@@ -2240,5 +2240,19 @@
       "React",
       "Tailwind CSS"
     ]
+  },
+  {
+    "title": "Zelo",
+    "summary": "Open-source multi-tenant SaaS foundation built with NestJS and React.",
+    "url": "https://github.com/JinPen-G/Zelo",
+    "category": "SaaS Boilerplate",
+    "tags": [
+      "TypeScript",
+      "NestJS",
+      "React",
+      "Prisma",
+      "MySQL"
+    ],
+    "description": "MIT-licensed foundation with tenant-scoped access, role-based permissions, subscriptions, a shared admin shell and pluggable business cores. Includes example cores and optional AI and MCP capabilities."
   }
 ]
