@@ -25,35 +25,43 @@ colors:
   'dark-border': 'oklch(0.37 0 0)'
   'dark-input': 'oklch(0.65 0.003 265)'
 typography:
+  brand:
+    fontFamily: 'Hanken Grotesk, ui-sans-serif, sans-serif'
+    fontSize: '2.3rem'
+    fontWeight: 700
+  code:
+    fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace'
+    fontSize: '0.875rem'
+    lineHeight: '1.625'
   display:
-    fontFamily: 'Vend Sans, Mona Sans, sans-serif'
+    fontFamily: 'Vend Sans, Hanken Grotesk, sans-serif'
     fontSize: 'clamp(3.6rem, 12.2vw, 13rem)'
     fontWeight: 700
     lineHeight: 0.94
     letterSpacing: '-0.025em'
   headline:
-    fontFamily: 'Vend Sans, Mona Sans, sans-serif'
+    fontFamily: 'Vend Sans, Hanken Grotesk, sans-serif'
     fontSize: 'clamp(3.2rem, 7.4vw, 8rem)'
     fontWeight: 700
     lineHeight: 1
     letterSpacing: '-0.035em'
   resource-title:
-    fontFamily: 'Mona Sans, ui-sans-serif, sans-serif'
+    fontFamily: 'Hanken Grotesk, ui-sans-serif, sans-serif'
     fontSize: 'clamp(1.4rem, 2.25vw, 2.2rem)'
     fontWeight: 700
     lineHeight: 1.25
     letterSpacing: '-0.025em'
   body:
-    fontFamily: 'Mona Sans, ui-sans-serif, sans-serif'
+    fontFamily: 'Hanken Grotesk, ui-sans-serif, sans-serif'
     fontSize: '1rem'
     lineHeight: 1.625
   label:
-    fontFamily: 'Roboto Mono, ui-monospace, monospace'
+    fontFamily: 'Hanken Grotesk, ui-sans-serif, sans-serif'
     fontSize: '0.875rem'
     fontWeight: 500
     lineHeight: '1.25rem'
   button:
-    fontFamily: 'Mona Sans, ui-sans-serif, sans-serif'
+    fontFamily: 'Hanken Grotesk, ui-sans-serif, sans-serif'
     fontSize: '0.875rem'
     fontWeight: 500
     lineHeight: '1.25rem'
@@ -132,13 +140,13 @@ components:
 
 **Creative North Star: "Type & Space / Quiet Monument"**
 
-Type & Space gives light mode a pale ground, dense black display type, and cobalt actions. Quiet Monument carries the same structure into matte dark surfaces, soft white text, and a pale action color. Scale and whitespace establish hierarchy; monospace text makes navigation, controls, and resource metadata feel precise.
+Type & Space gives light mode a pale ground, dense black display type, and cobalt actions. Quiet Monument carries the same structure into matte dark surfaces, soft white text, and a pale action color. Scale and whitespace establish hierarchy; Hanken Grotesk keeps navigation, controls, and resource metadata readable, while Vend Sans supplies the display voice.
 
 The directory is a ruled index rather than a gallery. Resource titles carry the strongest weight below the hero, with summaries, technology labels, and outbound actions arranged for scanning. FAQ content uses the same type contrast and rules, with longer answers given a readable measure.
 
 **Key Characteristics:**
 
-- Oversized proportional headlines paired with restrained monospace utilities.
+- Oversized proportional headlines paired with readable proportional interface text.
 - One responsive information structure across light and dark themes.
 - Flat page surfaces, visible rules, and minimally rounded controls.
 - Brief state feedback with reduced-motion support.
@@ -166,22 +174,24 @@ The frontmatter records default light values and explicit dark counterparts. Run
 
 ## Typography
 
-**Display Font:** Vend Sans, with Mona Sans and sans-serif fallbacks.  
-**Body Font:** Mona Sans, with ui-sans-serif and sans-serif fallbacks.  
-**Label/Mono Font:** Roboto Mono, with ui-monospace and monospace fallbacks.
+**Display Font:** Vend Sans, with Hanken Grotesk and sans-serif fallbacks.
 
-All three families are locally hosted WOFF2 files, loaded with swap. Mona Sans supports weights (200–900), Vend Sans (100–900), and Roboto Mono (100–700).
+**Body Font:** Hanken Grotesk, with ui-sans-serif and sans-serif fallbacks.
+
+**Interface Font:** Hanken Grotesk also carries navigation, filters, labels, badges, and actions. Real code samples use the system monospace stack.
+
+Both families are locally hosted variable WOFF2 files supporting weights (100–900), loaded with swap. Latin and Latin Extended subsets have separate Unicode ranges; English pages load only the two Latin assets. Preload the Hanken Latin asset used throughout the interface. Ship the upstream OFL licenses beside the files; do not load third-party font CSS.
 
 ### Hierarchy
 
-- **Display:** the frontmatter display role supplies the directory headline. Its first line uses Mona Sans at (0.96em) with tighter tracking (-0.04em); the second uses Vend Sans.
+- **Display:** the frontmatter display role supplies the directory headline. Its first line uses Hanken Grotesk at (0.96em) with tighter tracking (-0.04em); the second uses Vend Sans.
 - **Headline:** the FAQ title uses the headline role and changes to weight (500) in dark mode.
 - **Resource title:** the frontmatter resource-title role applies on desktop; smaller screens use (24px), then (30px) from the small breakpoint. Titles wrap anywhere when necessary.
-- **Section title:** Mona Sans semibold, (24px), commonly increasing to (30px) at the small breakpoint, with tight tracking.
-- **Body:** regular proportional text uses the body role. FAQ answers increase to (18px) from the small breakpoint and have a maximum measure (75ch). Desktop resource summaries instead use Roboto Mono (17px).
-- **Label:** filter labels and navigation use Roboto Mono. Filter controls grow from (16px) to (18px); desktop navigation grows from (16px) to (20px) at the extra-large breakpoint. Footer metadata uses (12px).
+- **Section title:** Hanken Grotesk semibold, (24px), commonly increasing to (30px) at the small breakpoint, with tight tracking.
+- **Body:** resource summaries use Hanken at (16px) with (26px) line height. FAQ answers increase to (18px) from the small breakpoint. Both use a maximum measure of (65ch), natural wrapping, and progressive pretty wrapping; summaries are never line-clamped.
+- **Label:** navigation, filters, badges, and actions use Hanken. Filter controls grow from (16px) to (18px); desktop navigation grows from (16px) to (20px) at the extra-large breakpoint. Footer metadata uses (12px). Hierarchy comes from size, weight, spacing, and tone, without a third decorative family.
 
-**The Type Contrast Rule.** Use proportional faces for display and content hierarchy, and the mono face for navigation, filtering, and compact metadata.
+**The Type Contrast Rule.** Use Vend Sans for the main display voice and Hanken Grotesk for readable content and controls. Reserve the system monospace stack for real code.
 
 ## Layout
 
@@ -189,7 +199,7 @@ The shell uses the available page width with equal horizontal gutters: (20px), (
 
 The directory headline scales fluidly. Its section padding is (48px) at the top, (64px) from small, and (4.1vw) from large. Search follows with (44px), increasing to (48px) from small. The three toolbar controls stack on narrow screens; at medium the keyword field spans a four-column grid and the two filters split the next row. From large, the columns use proportions (2.25:1:1), with (28px) gaps.
 
-Resource rows stack on narrow screens with (16px) gaps and (24px) vertical padding. From large, four columns use `minmax(0,1.095fr) minmax(0,1.336fr) minmax(0,1fr) auto`, with (28px) gaps and (14px) vertical padding. Desktop rows have minimum height (84px), with the first row (108px). Summaries clamp to two lines on small screens and one on large; technology summaries open an overlaid full list.
+Resource rows stack on narrow screens with (16px) gaps and (28px) vertical padding. From large, three columns use `minmax(0,0.85fr) minmax(0,2fr) auto`, with (32px) gaps and (32px) vertical padding. The content column holds the complete summary above wrapping badges. Featured has (28px) vertical padding and a minimum desktop height of (144px). Row heights follow the actual content. Additional tags expand inline.
 
 FAQ groups stack until large, then split into a narrow heading and broad accordion column in proportions (0.85:2.8), separated by (64px). Navigation becomes a right-side Sheet below large; its width is full on narrow screens and capped at (448px) from small. The submit action in the header is visible from small, and remains available inside mobile navigation.
 
@@ -197,7 +207,7 @@ The active breakpoints are small (640px), medium (768px), large (1024px), and ex
 
 ## Elevation & Depth
 
-The main page, header, footer, rows, and FAQ groups are flat. Borders and tonal hover fills create separation. Popovers, selects, and expanded technology details use the medium shadow; the mobile navigation Sheet uses the large shadow with a black scrim (80% opacity). Exact shadow values live in the sidecar.
+The main page, header, footer, rows, and FAQ groups are flat. Borders and tonal hover fills create separation. Popovers and selects use the medium shadow; the mobile navigation Sheet uses the large shadow with a black scrim (80% opacity). Exact shadow values live in the sidecar.
 
 **The Flat Index Rule.** Keep directory rows flat and separated by rules; reserve elevation for overlays and floating detail surfaces.
 
@@ -217,21 +227,25 @@ Keyboard focus uses a primary ring (2px) with a background-colored offset (2px) 
 
 ### Chips
 
-Search and category indicators use muted fills, the small radius, mono text (12px), and compact padding. Removable technology filters use secondary small Buttons (32px high) with an inline close icon. Clear all remains a text link.
+Search and category indicators use muted fills, the small radius, Hanken text (12px), and compact padding. Removable technology filters use secondary small Buttons (32px high) with an inline close icon. Clear all remains a text link.
 
 ### Cards / Containers
 
-The shipping catalog uses ruled resource rows rather than card tiles. Hover adds muted fill at (35% opacity), changes the title to primary, and shifts the visit arrow right by (4px). Each title and visit action remains a real outbound link with independent keyboard focus. Full technology details use a bordered popover surface (256px wide) with (16px) padding.
+The shipping catalog uses ruled resource rows rather than card tiles. On desktop, each row has a title column, a wider content column with the complete summary above the tags, and an outbound action. Mobile stacks these in the same reading order. Summaries wrap naturally in the body face without line clamping or shortened overrides. Technology tags use subdued outline shadcn Badges, wrapping within the content column. Show five unique tags initially; a +N Button expands the rest inline and becomes Show less. Hover adds muted fill at (35% opacity), changes the title to primary, and shifts the visit arrow right by (4px). Each title and visit action remains a real outbound link with independent keyboard focus.
 
-The default first page highlights LaunchSaaS as a featured resource with a primary tint, an inline Featured badge, generous padding, an unclamped summary, and a filled outbound action. Keyword, category, or technology filters restore the ordinary row treatment; the featured presentation never injects or duplicates a search result. Both themes use the same complete (1px) border, primary title, filled Featured badge, spacing, and outbound action. Light mode uses primary at (5% opacity), increasing to (10%) on hover, and a primary border at (35% opacity). Dark mode uses (15%), (20%), and (50%) respectively. Theme changes affect colors and contrast only; they never add or remove structural decoration. All colors come from semantic theme roles.
+The unfiltered first page in both Random and Newest order highlights LaunchSaaS as a featured resource with a primary tint, an inline Featured badge, generous padding, an unclamped summary, and a filled outbound action. Keyword, category, or technology filters restore the ordinary row treatment; the featured presentation never injects or duplicates a search result. Both themes use the same complete (1px) border, primary title, filled Featured badge, spacing, and outbound action. Light mode uses primary at (5% opacity), increasing to (10%) on hover, and a primary border at (35% opacity). Dark mode uses (15%), (20%), and (50%) respectively. Theme changes affect colors and contrast only; they never add or remove structural decoration. All colors come from semantic theme roles.
+
+### Resource sorting
+
+Above the results, show the count and a visible Random / Newest single-selection shadcn ToggleGroup. Use a muted track, a background-colored selected segment, semantic text and focus states, and proportional labels. Exactly one segment remains selected. Random is the default and shows a neighboring Shuffle Button. The controls wrap below the count on narrow screens. Sorting and shuffling preserve filters and reset pagination; clearing filters preserves the order. The Featured resource retains its first position only in the unfiltered first page.
 
 ### Inputs / Fields
 
-Search and filter triggers share the page background, input-colored border, and medium radius. Search is (56px) high, increasing to (60px) from small; its search icon and submit arrow sit inside the field. Category and technology controls follow the same height and mono type. The searchable technology Popover matches its trigger width with a minimum (256px), uses checkbox indicators, and provides Clear selection and Done controls.
+Search and filter triggers share the page background, input-colored border, and medium radius. Search is (56px) high, increasing to (60px) from small; its search icon and submit arrow sit inside the field. Category and technology controls follow the same height and Hanken type. The searchable technology Popover matches its trigger width with a minimum (256px), uses checkbox indicators, and provides Clear selection and Done controls.
 
 ### Navigation
 
-The wordmark is proportional bold text; desktop links are mono. The active page has stronger weight and a primary underline (2px). Theme selection defaults to the system and can be toggled explicitly in the shared header at every size. Footer navigation uses smaller mono links and wraps naturally. The Victory attribution links to `https://github.com/victorymakes`.
+The wordmark is proportional bold text; desktop links use Hanken. The active page has stronger weight and a primary underline (2px). Theme selection defaults to the system and can be toggled explicitly in the shared header at every size. Footer navigation uses smaller Hanken links and wraps naturally. The Victory attribution links to `https://github.com/victorymakes`.
 
 ### FAQ Accordion
 
@@ -254,5 +268,5 @@ Color and arrow transitions use Tailwind's default duration (150ms) and easing. 
 
 - **Don't** hardcode a light-only color into a shared control.
 - **Don't** replace the directory's ruled rows with elevated marketing cards.
-- **Don't** substitute system fonts for the locally hosted display and monospace faces.
+- **Don't** substitute system fonts for the locally hosted display and interface faces; use monospace only for real code.
 - **Don't** use the dark wave as content or make it intercept pointer input.

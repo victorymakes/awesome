@@ -14,7 +14,7 @@ export function Footer() {
         </div>
         <nav
           aria-label="Footer navigation"
-          className="flex flex-wrap gap-x-7 gap-y-3 font-mono text-sm"
+          className="flex flex-wrap gap-x-7 gap-y-3 font-sans text-sm"
         >
           <Link href="/faq" className="hover:text-primary">
             Questions & answers
@@ -37,7 +37,7 @@ export function Footer() {
           </a>
         </nav>
       </div>
-      <p className="text-muted-foreground mt-9 font-mono text-xs">
+      <p className="text-muted-foreground mt-9 font-sans text-xs">
         © {new Date().getFullYear()} AwesomeLists · Made by{' '}
         <a
           href="https://github.com/victorymakes"

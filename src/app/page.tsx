@@ -1,18 +1,18 @@
 import Link from 'next/link';
+import { redirect } from 'next/navigation';
 import { ArrowRight, ArrowUpRight, SearchX } from 'lucide-react';
 import { AwsomeSearchForm } from '@/components/awsome-search-form';
 import { AwsomePagination } from '@/components/awsome-pagination';
 import { Button } from '@/components/ui/button';
+import { CatalogSort } from '@/components/catalog-sort';
+import { ResourceTags } from '@/components/resource-tags';
 import { awsomeService } from '@/service/awsome-service';
 import { cn } from '@/lib/utils';
+import { catalogSort, FEATURED_RESOURCE_URL, validCatalogSeed } from '@/lib/catalog';
 
 type Parameters = Record<string, string | string[] | undefined>;
 const single = (value: string | string[] | undefined) =>
   Array.isArray(value) ? (value[0] ?? '') : (value ?? '');
-const shortDescriptions: Record<string, string> = {
-  'saas-boilerplate.dev': 'Nuxt starter with teams, billing and email.',
-  Mkdirs: 'Directory starter with listings, payments and CMS.',
-};
 const priorityTags = [
   'Next.js',
   'TanStack Start',
@@ -29,17 +29,40 @@ const priorityTags = [
 export default async function Home({ searchParams }: { searchParams: Promise<Parameters> }) {
   const params = await searchParams;
   const category = single(params.category);
-  const q = single(params.q);
+  const q = single(params.q).trim();
+  const sort = catalogSort(single(params.sort));
+  const requestedSeed = single(params.seed);
+  const seed = validCatalogSeed(requestedSeed) ? requestedSeed : '';
+  if (sort === 'random' && !seed) {
+    const nextParams = new URLSearchParams();
+    Object.entries(params).forEach(([key, value]) => {
+      if (Array.isArray(value)) value.forEach((entry) => nextParams.append(key, entry));
+      else if (value !== undefined) nextParams.set(key, value);
+    });
+    nextParams.set('sort', sort);
+    nextParams.set('seed', crypto.randomUUID());
+    redirect(`/?${nextParams.toString()}`);
+  }
   const selectedTags = (
     Array.isArray(params.tag) ? params.tag : params.tag ? [params.tag] : []
   ).filter(Boolean);
   const [pageData, allItems, categories, tags] = await Promise.all([
-    awsomeService.getAwsomeItems(category, selectedTags, Number(single(params.page)), q),
+    awsomeService.getAwsomeItems(
+      category,
+      selectedTags,
+      Number(single(params.page)),
+      q,
+      sort,
+      seed,
+    ),
     awsomeService.getAllAwsomeItems(),
     awsomeService.getCategories(),
     awsomeService.getTags(),
   ]);
   const paginationParams = new URLSearchParams();
+  paginationParams.set('sort', sort);
+  if (seed) paginationParams.set('seed', seed);
+  const clearFiltersHref = `/?${paginationParams.toString()}`;
   if (category) paginationParams.set('category', category);
   if (q) paginationParams.set('q', q);
   selectedTags.forEach((tag) => paginationParams.append('tag', tag));
@@ -55,28 +78,32 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
           <span className="block font-sans text-[0.96em] tracking-[-0.04em]">Your next</span>{' '}
           <span className="font-display block">starting point.</span>
         </h1>
-        <p className="relative z-10 mt-7 font-mono text-base leading-relaxed sm:mt-8 sm:text-xl lg:text-[clamp(1.25rem,1.95vw,2rem)]">
+        <p className="relative z-10 mt-7 font-sans text-base leading-relaxed sm:mt-8 sm:text-xl lg:text-[clamp(1.25rem,1.95vw,2rem)]">
           Discover <span className="text-primary font-bold tabular-nums">{allItems.length}</span>{' '}
           curated SaaS boilerplates and developer tools.
         </p>
       </section>
-      <AwsomeSearchForm categories={categories} tags={tags} />
-      <section
+      <AwsomeSearchForm categories={categories} tags={tags} clearFiltersHref={clearFiltersHref} />
+      <div
+        className="mb-5 flex scroll-mt-6 flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
         id="results"
+      >
+        <p role="status" className="text-muted-foreground text-sm">
+          {pageData.count} {pageData.count === 1 ? 'resource' : 'resources'}
+          {filtered ? ' found' : ''}
+          {q ? ` for “${q}”` : ''}
+        </p>
+        <CatalogSort sort={sort} seed={seed} />
+      </div>
+      <section
         aria-label="Resource directory"
         aria-live="polite"
         aria-atomic="false"
         className="border-border scroll-mt-6 border-t"
       >
-        {filtered && (
-          <p role="status" className="text-muted-foreground border-b py-5 font-mono text-sm">
-            {pageData.count} {pageData.count === 1 ? 'resource' : 'resources'} found
-            {q ? ` for “${q}”` : ''}
-          </p>
-        )}
         {pageData.data.map((item, index) => {
           const featured =
-            !filtered && pageData.page === 1 && index === 0 && item.title === 'LaunchSaaS';
+            !filtered && pageData.page === 1 && index === 0 && item.url === FEATURED_RESOURCE_URL;
           const uniqueTags = [...new Set(item.tags)];
           const displayTags = [...uniqueTags].sort(
             (a, b) =>
@@ -85,13 +112,13 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
           );
           return (
             <article
-              key={`${item.url}-${item.title}-${index}`}
+              key={item.url}
               data-featured={featured || undefined}
               className={cn(
-                'group grid min-w-0 gap-4 border-b transition-colors lg:grid-cols-[minmax(0,1.095fr)_minmax(0,1.336fr)_minmax(0,1fr)_auto] lg:items-center lg:gap-7',
+                'group grid min-w-0 gap-4 border-b transition-colors lg:grid-cols-[minmax(0,0.85fr)_minmax(0,2fr)_auto] lg:items-start lg:gap-8',
                 featured
                   ? 'border-primary/35 bg-primary/5 hover:bg-primary/10 dark:border-primary/50 dark:bg-primary/15 dark:hover:bg-primary/20 border px-5 py-7 sm:px-7 lg:min-h-36'
-                  : 'border-border hover:bg-muted/35 py-6 lg:min-h-21 lg:py-3.5 lg:first:min-h-27',
+                  : 'border-border hover:bg-muted/35 py-7 lg:py-8',
               )}
             >
               <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2">
@@ -114,35 +141,18 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
                   </span>
                 )}
               </div>
-              <p
-                className={cn(
-                  'text-foreground/90 min-w-0 text-sm leading-relaxed sm:text-base lg:font-mono lg:text-[1.0625rem]',
-                  !featured && 'line-clamp-2 lg:line-clamp-1',
-                )}
-                title={item.summary}
-              >
-                {shortDescriptions[item.title] ?? item.summary}
-              </p>
-              <details className="relative min-w-0 font-mono text-xs leading-relaxed lg:border-l lg:pl-7 lg:text-[1.0625rem]">
-                <summary
-                  className={cn(
-                    'text-foreground/90 hover:text-primary cursor-pointer list-none underline-offset-4 hover:underline',
-                    !featured && 'truncate',
-                  )}
-                  aria-label={`Show all technologies for ${item.title}`}
-                >
-                  {displayTags.slice(0, 3).join(', ')}
-                </summary>
-                <div className="bg-popover text-popover-foreground absolute right-0 z-20 mt-2 w-64 rounded-md border p-4 text-sm shadow-md">
-                  {uniqueTags.join(', ')}
-                </div>
-              </details>
+              <div className="min-w-0 space-y-4">
+                <p className="text-foreground/90 max-w-prose text-base leading-relaxed text-pretty [overflow-wrap:anywhere]">
+                  {item.summary}
+                </p>
+                <ResourceTags tags={displayTags} title={item.title} />
+              </div>
               <a
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(
-                  'inline-flex min-h-10 items-center gap-2 justify-self-start font-mono text-sm font-semibold whitespace-nowrap lg:justify-self-end',
+                  'inline-flex min-h-10 items-center gap-2 justify-self-start font-sans text-sm font-semibold whitespace-nowrap lg:justify-self-end',
                   featured
                     ? 'bg-primary text-primary-foreground hover:bg-primary/90 rounded-md px-4 py-3'
                     : 'text-primary underline-offset-4 hover:underline lg:text-lg',
@@ -166,7 +176,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
               Try a different keyword or remove a technology filter.
             </p>
             <Button asChild className="mt-7">
-              <Link href="/" scroll={false}>
+              <Link href={clearFiltersHref} scroll={false}>
                 Clear filters <ArrowRight aria-hidden="true" />
               </Link>
             </Button>
@@ -187,7 +197,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
         </div>
         <Link
           href="/faq#contribute"
-          className="text-primary inline-flex items-center gap-2 font-mono text-sm hover:underline"
+          className="text-primary inline-flex items-center gap-2 font-sans text-sm hover:underline"
         >
           Share a resource <ArrowUpRight className="size-4" aria-hidden="true" />
         </Link>

@@ -58,8 +58,8 @@ npm run build
 ```
 
 The catalog tests use Node's built-in TypeScript stripping. They cover keyword
-search combined with category and technology filters, pagination bounds, and
-empty results.
+search combined with category and technology filters, stable seeded random
+ordering, newest ordering, Featured placement, pagination bounds, and catalog dates.
 
 ### Browsing the directory
 
@@ -68,11 +68,27 @@ resource must match every selected technology. Category and technology changes
 apply immediately; submit keywords with Enter or the search arrow. Filters stay
 in the URL and are preserved when paging through the results.
 
+Use the Random / Newest segmented control above the results to change the order.
+Random is the default; its seed stays in the URL, keeping refreshes, pagination,
+and shared links consistent. Shuffle starts a new random order. Newest sorts by
+when each resource was first added to this directory, with stable URL ordering
+for equal timestamps. Changing filters, sorting, or shuffling returns to page one;
+clearing filters keeps the sort and random seed.
+
+LaunchSaaS stays first as Featured on the unfiltered first page. All other
+resources participate in the selected order, without repeating the Featured
+resource on later pages. Search and filter results sort every matching resource
+normally. Resource summaries display in full, followed by technology badges;
+use +N to expand tags beyond the first five and Show less to collapse them.
+
 Light and dark modes share the same layout and semantic Tailwind theme. The
 initial theme follows the system preference, and the header toggle saves an
 explicit choice. Shared shadcn controls use the same tokens, including popovers,
 focus states, borders, and muted text. Fonts are served locally from
-`public/fonts/`, with their license files alongside them.
+`public/fonts/`, with their license files alongside them. Vend Sans carries the
+main display voice; Hanken Grotesk unifies body text and interface controls. Only
+real code uses the system monospace stack. Latin and Latin Extended subsets load
+on demand, with the primary Hanken Latin asset preloaded.
 
 ## 🤝 Contributing
 
@@ -92,6 +108,7 @@ This is an open-source project, and we welcome contributions! The easiest way to
   "title": "Your Project Name",
   "summary": "A brief description of your project",
   "url": "https://example.com",
+  "addedAt": "2026-12-08T00:00:00Z",
   "category": "SaaS Boilerplate",
   "tags": ["Framework", "Library", "Tool", "Technology"],
   "description": "Optional detailed description",
@@ -105,6 +122,9 @@ This is an open-source project, and we welcome contributions! The easiest way to
 - Add relevant tags to help others find your project
 - Keep summaries concise and informative
 - Ensure the URL is working and points to the correct resource
+- Set `addedAt` to the first-added UTC timestamp in ISO 8601 format; preserve it
+  when updating existing resources. Historical entries use their first appearance
+  on the repository's main branch, including the original batch import timestamp.
 
 See [FAQ](https://www.awesomelists.link/faq) for more details.
 

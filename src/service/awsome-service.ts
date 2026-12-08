@@ -1,7 +1,7 @@
 import { awesomeItems, categories, tags } from '@/data';
 import { AwsomeItem } from '@/model/awsome-item';
 import { PageData } from '@/model/page-data';
-import { queryCatalog } from '@/lib/catalog';
+import { queryCatalog, type CatalogSort } from '@/lib/catalog';
 
 class AwsomeService {
   async getCategories(): Promise<string[]> {
@@ -21,8 +21,10 @@ class AwsomeService {
     tags?: string[],
     page?: number,
     q?: string,
+    sort?: CatalogSort,
+    seed?: string,
   ): Promise<PageData<AwsomeItem[]>> {
-    return queryCatalog(await this.getAllAwsomeItems(), { category, tags, page, q });
+    return queryCatalog(await this.getAllAwsomeItems(), { category, tags, page, q, sort, seed });
   }
 }
 

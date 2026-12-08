@@ -18,7 +18,7 @@ export function AwsomePagination({ current, total, queryString }: PaginationProp
   return (
     <nav
       aria-label="Resource pagination"
-      className="mt-8 flex items-center justify-between gap-3 font-mono text-sm"
+      className="mt-8 flex items-center justify-between gap-3 font-sans text-sm"
     >
       {current > 1 ? (
         <Button asChild variant="outline">

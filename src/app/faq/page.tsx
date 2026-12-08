@@ -26,7 +26,7 @@ const groups = [
   {
     id: 'finding-resources',
     title: 'Finding resources',
-    ids: ['search-filter', 'categories', 'dark-mode', 'mobile-friendly'],
+    ids: ['search-filter', 'sorting', 'categories', 'dark-mode', 'mobile-friendly'],
   },
   {
     id: 'contribute',
@@ -56,8 +56,9 @@ function Answer({ id, text }: { id: string; text: string }) {
           with a keyword.
         </p>
         <p>
-          Use Clear all to start again. Your search and filters stay in the URL, so you can share a
-          result or use your browser’s back button. Pagination keeps your filters.
+          Use Clear all to remove your filters while keeping the current sort order. Your search,
+          filters, and sort order stay in the URL, so you can share a result or use your browser’s
+          back button. Pagination keeps these settings.
         </p>
       </div>
     );
@@ -114,6 +115,7 @@ function Answer({ id, text }: { id: string; text: string }) {
                 title: 'Your project name',
                 summary: 'A concise, accurate description.',
                 url: 'https://example.com',
+                addedAt: '2026-12-08T00:00:00Z',
                 category: 'SaaS Boilerplate',
                 tags: ['Next.js', 'TypeScript'],
               },
@@ -123,8 +125,9 @@ function Answer({ id, text }: { id: string; text: string }) {
           </code>
         </pre>
         <p>
-          Check for duplicates before submitting. Mention any new category or tag in your pull
-          request.
+          Set addedAt to the UTC time the resource is first added, using the ISO 8601 format shown
+          above. Keep it unchanged when editing a resource. Check for duplicates before submitting,
+          and mention any new category or tag in your pull request.
         </p>
       </div>
     );
@@ -147,7 +150,7 @@ export default function FAQPage() {
       </section>
       <nav
         aria-label="FAQ topics"
-        className="flex flex-wrap gap-x-8 gap-y-4 border-b pb-8 font-mono text-sm sm:text-base"
+        className="flex flex-wrap gap-x-8 gap-y-4 border-b pb-8 font-sans text-sm sm:text-base"
       >
         <span className="text-muted-foreground">On this page:</span>
         {groups.map((group) => (
@@ -186,7 +189,7 @@ export default function FAQPage() {
                   <AccordionTrigger className="hover:text-primary gap-6 py-5 text-left text-lg leading-snug font-semibold tracking-tight hover:no-underline sm:text-xl [&>svg]:size-5">
                     {faq.question}
                   </AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground max-w-[75ch] pb-7 text-base leading-relaxed sm:text-lg">
+                  <AccordionContent className="text-muted-foreground max-w-prose pb-7 text-base leading-relaxed text-pretty sm:text-lg">
                     <Answer id={id} text={faq.answer} />
                   </AccordionContent>
                 </AccordionItem>
@@ -204,7 +207,7 @@ export default function FAQPage() {
             Open an issue, suggest an improvement, or help grow the collection.
           </p>
         </div>
-        <Button asChild className="h-12 self-start font-mono">
+        <Button asChild className="h-12 self-start font-sans">
           <a
             href="https://github.com/victorymakes/awesome/issues"
             target="_blank"
@@ -216,7 +219,7 @@ export default function FAQPage() {
       </section>
       <Link
         href="/"
-        className="text-primary inline-flex min-h-11 items-center gap-3 font-mono text-sm hover:underline"
+        className="text-primary inline-flex min-h-11 items-center gap-3 font-sans text-sm hover:underline"
       >
         Back to the directory <ArrowRight className="size-4" aria-hidden="true" />
       </Link>

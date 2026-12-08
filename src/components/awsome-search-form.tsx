@@ -17,9 +17,10 @@ import {
 interface SearchProps {
   categories: string[];
   tags: string[];
+  clearFiltersHref: string;
 }
 
-export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
+export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }: SearchProps) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const serialized = searchParams.toString();
@@ -35,7 +36,8 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
   }, [serialized]);
 
   function update(next: { q?: string; category?: string; tags?: string[] } = {}) {
-    const params = new URLSearchParams();
+    const params = new URLSearchParams(searchParams.toString());
+    ['q', 'category', 'tag', 'page'].forEach((key) => params.delete(key));
     const q = (next.q ?? query).trim();
     const cat = next.category ?? category;
     const selected = next.tags ?? tags;
@@ -61,9 +63,17 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
       onSubmit={submit}
       aria-label="Search and filter resources"
       aria-busy={pending}
-      className="mt-11 mb-[3.1875rem] sm:mt-12"
+      className="mt-11 mb-7 sm:mt-12 sm:mb-8"
     >
       <div className="grid items-end gap-5 md:grid-cols-4 lg:grid-cols-[minmax(0,2.25fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-7">
+        <input
+          type="hidden"
+          name="sort"
+          value={searchParams.get('sort') === 'newest' ? 'newest' : 'random'}
+        />
+        {searchParams.get('seed') && (
+          <input type="hidden" name="seed" value={searchParams.get('seed')!} />
+        )}
         <div className="relative md:col-span-4 lg:col-span-1">
           <label htmlFor="resource-search" className="sr-only">
             Search resources
@@ -80,7 +90,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search resources"
             disabled={pending}
-            className="border-input bg-background text-foreground placeholder:text-muted-foreground h-14 w-full rounded-md border pr-14 pl-20 font-mono text-base outline-offset-4 disabled:opacity-60 sm:h-15 sm:text-lg"
+            className="border-input bg-background text-foreground placeholder:text-muted-foreground h-14 w-full rounded-md border pr-14 pl-20 font-sans text-base outline-offset-4 disabled:opacity-60 sm:h-15 sm:text-lg"
           />
           <Button
             id="search-submit"
@@ -102,7 +112,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
           <label
             id="category-label"
             htmlFor="category-filter"
-            className="relative -top-1.5 mb-2 block pl-2 font-mono text-sm font-medium sm:text-lg/6"
+            className="relative -top-1.5 mb-2 block pl-2 font-sans text-sm font-medium sm:text-lg/6"
           >
             Category
           </label>
@@ -119,7 +129,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
             <SelectTrigger
               id="category-filter"
               aria-labelledby="category-label"
-              className="border-input h-14 px-5 font-mono text-base sm:h-15 sm:text-lg"
+              className="border-input h-14 px-5 font-sans text-base sm:h-15 sm:text-lg"
             >
               <SelectValue placeholder="All resources" />
             </SelectTrigger>
@@ -137,7 +147,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
           <label
             id="technology-label"
             htmlFor="technology-filter"
-            className="relative -top-1.5 mb-2 block pl-1 font-mono text-sm font-medium sm:text-lg/6"
+            className="relative -top-1.5 mb-2 block pl-1 font-sans text-sm font-medium sm:text-lg/6"
           >
             Technology
           </label>
@@ -159,7 +169,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
       </div>
       {active && (
         <div
-          className="mt-5 flex flex-wrap items-center gap-2 font-mono text-xs"
+          className="mt-5 flex flex-wrap items-center gap-2 font-sans text-xs"
           aria-label="Active filters"
         >
           {searchParams.get('q') && (
@@ -173,7 +183,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
               size="sm"
               type="button"
               disabled={pending}
-              className="h-8 font-mono text-xs"
+              className="h-8 font-sans text-xs"
               onClick={() => {
                 const next = tags.filter((value) => value !== tag);
                 setTags(next);
@@ -186,7 +196,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
             </Button>
           ))}
           <Link
-            href="/"
+            href={clearFiltersHref}
             scroll={false}
             className="text-primary ml-1 px-2 py-2 underline underline-offset-4"
           >

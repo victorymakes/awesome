@@ -33,7 +33,7 @@ export function Navbar() {
         </Link>
         <nav
           aria-label="Main navigation"
-          className="relative -top-0.5 ml-auto hidden items-center gap-8 font-mono text-base lg:flex xl:gap-16 xl:text-xl"
+          className="relative -top-0.5 ml-auto hidden items-center gap-8 font-sans text-base lg:flex xl:gap-16 xl:text-xl"
         >
           {[
             ['/', 'Directory'],
@@ -64,7 +64,7 @@ export function Navbar() {
         <div className="flex shrink-0 items-center gap-3 sm:gap-7 lg:ml-10 xl:ml-16">
           <Button
             asChild
-            className="hidden h-12 px-6 font-mono text-base sm:inline-flex xl:h-13 xl:px-7 xl:text-xl"
+            className="hidden h-12 px-6 font-sans text-base sm:inline-flex xl:h-13 xl:px-7 xl:text-xl"
           >
             <Link href="/faq#contribute">
               Submit a resource <ArrowRight aria-hidden="true" />
@@ -107,7 +107,7 @@ export function Navbar() {
                 >
                   GitHub <ArrowUpRight className="inline size-5" aria-hidden="true" />
                 </a>
-                <Button asChild className="mt-5 h-12 font-mono">
+                <Button asChild className="mt-5 h-12 font-sans">
                   <Link href="/faq#contribute" onClick={() => setOpen(false)}>
                     Submit a resource <ArrowRight aria-hidden="true" />
                   </Link>
