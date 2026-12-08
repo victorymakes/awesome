@@ -1,5 +1,11 @@
 export const faqs: Array<{ id: string; question: string; answer: string }> = [
   {
+    id: 'sorting',
+    question: 'How are resources sorted?',
+    answer:
+      'Random is the default, giving resources throughout the collection a chance to appear on the first page. The order stays the same when you refresh, paginate, or share the URL. Choose Shuffle for a new random order, or Newest to browse by the time each resource was first added to this directory. Editing a resource does not make it new again.\n\nLaunchSaaS remains the Featured first resource on the unfiltered first page in either order. When you search or filter, it participates in the same ordering as every other matching resource. Changing the sort or filters returns you to page one.',
+  },
+  {
     id: 'what-is-awesomelists',
     question: 'What is AwesomeLists?',
     answer:

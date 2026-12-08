@@ -17,9 +17,10 @@ import {
 interface SearchProps {
   categories: string[];
   tags: string[];
+  clearFiltersHref: string;
 }
 
-export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
+export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }: SearchProps) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const serialized = searchParams.toString();
@@ -35,7 +36,8 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
   }, [serialized]);
 
   function update(next: { q?: string; category?: string; tags?: string[] } = {}) {
-    const params = new URLSearchParams();
+    const params = new URLSearchParams(searchParams.toString());
+    ['q', 'category', 'tag', 'page'].forEach((key) => params.delete(key));
     const q = (next.q ?? query).trim();
     const cat = next.category ?? category;
     const selected = next.tags ?? tags;
@@ -61,9 +63,17 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
       onSubmit={submit}
       aria-label="Search and filter resources"
       aria-busy={pending}
-      className="mt-11 mb-[3.1875rem] sm:mt-12"
+      className="mt-11 mb-7 sm:mt-12 sm:mb-8"
     >
       <div className="grid items-end gap-5 md:grid-cols-4 lg:grid-cols-[minmax(0,2.25fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-7">
+        <input
+          type="hidden"
+          name="sort"
+          value={searchParams.get('sort') === 'newest' ? 'newest' : 'random'}
+        />
+        {searchParams.get('seed') && (
+          <input type="hidden" name="seed" value={searchParams.get('seed')!} />
+        )}
         <div className="relative md:col-span-4 lg:col-span-1">
           <label htmlFor="resource-search" className="sr-only">
             Search resources
@@ -186,7 +196,7 @@ export function AwsomeSearchForm({ categories, tags: options }: SearchProps) {
             </Button>
           ))}
           <Link
-            href="/"
+            href={clearFiltersHref}
             scroll={false}
             className="text-primary ml-1 px-2 py-2 underline underline-offset-4"
           >
