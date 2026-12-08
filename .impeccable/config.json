@@ -1,21 +1,3 @@
 {
-  "buildPath": "comp",
-  "detector": {
-    "ignoreRules": [],
-    "ignoreFiles": [],
-    "ignoreValues": [
-      {
-        "rule": "overused-font",
-        "value": "mona sans",
-        "createdAt": "2026-12-08T08:46:10.324Z",
-        "reason": "Agent review: retained intentional body and resource-title font documented in DESIGN.md Typography; globals.css is unchanged by this task."
-      },
-      {
-        "rule": "overused-font",
-        "value": "roboto",
-        "createdAt": "2026-12-08T08:46:10.749Z",
-        "reason": "Agent review: finding matches Roboto Mono, the intentional metadata and navigation font documented in DESIGN.md Typography, rather than Roboto body text; globals.css is unchanged by this task."
-      }
-    ]
-  }
+  "buildPath": "comp"
 }

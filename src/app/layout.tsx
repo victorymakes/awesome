@@ -54,6 +54,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang={configuration.language} className="scroll-smooth" suppressHydrationWarning>
       <head>
+        <link
+          rel="preload"
+          href="/fonts/hanken-grotesk-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <GoogleAnalytics id={configuration.analytics.google.id} />
         <MicrosoftClarity
           id={configuration.analytics.microsoft.id}
@@ -64,7 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider>
           <a
             href="#main"
-            className="bg-primary text-primary-foreground sr-only z-50 rounded-md px-5 py-3 font-mono focus:not-sr-only focus:fixed focus:top-4 focus:left-5"
+            className="bg-primary text-primary-foreground sr-only z-50 rounded-md px-5 py-3 font-sans focus:not-sr-only focus:fixed focus:top-4 focus:left-5"
           >
             Skip to content
           </a>

@@ -58,7 +58,7 @@ export const MultiSelect = forwardRef<HTMLButtonElement, MultiSelectProps>(funct
           aria-expanded={open}
           disabled={disabled}
           className={cn(
-            'border-input h-14 w-full justify-between gap-3 px-5 text-left font-mono text-base font-normal sm:h-15 sm:text-lg',
+            'border-input h-14 w-full justify-between gap-3 px-5 text-left font-sans text-base font-normal sm:h-15 sm:text-lg',
             className,
           )}
         >

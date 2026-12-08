@@ -85,7 +85,10 @@ Light and dark modes share the same layout and semantic Tailwind theme. The
 initial theme follows the system preference, and the header toggle saves an
 explicit choice. Shared shadcn controls use the same tokens, including popovers,
 focus states, borders, and muted text. Fonts are served locally from
-`public/fonts/`, with their license files alongside them.
+`public/fonts/`, with their license files alongside them. Vend Sans carries the
+main display voice; Hanken Grotesk unifies body text and interface controls. Only
+real code uses the system monospace stack. Latin and Latin Extended subsets load
+on demand, with the primary Hanken Latin asset preloaded.
 
 ## 🤝 Contributing
 

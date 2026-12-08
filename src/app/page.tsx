@@ -78,7 +78,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
           <span className="block font-sans text-[0.96em] tracking-[-0.04em]">Your next</span>{' '}
           <span className="font-display block">starting point.</span>
         </h1>
-        <p className="relative z-10 mt-7 font-mono text-base leading-relaxed sm:mt-8 sm:text-xl lg:text-[clamp(1.25rem,1.95vw,2rem)]">
+        <p className="relative z-10 mt-7 font-sans text-base leading-relaxed sm:mt-8 sm:text-xl lg:text-[clamp(1.25rem,1.95vw,2rem)]">
           Discover <span className="text-primary font-bold tabular-nums">{allItems.length}</span>{' '}
           curated SaaS boilerplates and developer tools.
         </p>
@@ -142,7 +142,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
                 )}
               </div>
               <div className="min-w-0 space-y-4">
-                <p className="text-foreground/90 max-w-[75ch] text-base leading-relaxed [overflow-wrap:anywhere]">
+                <p className="text-foreground/90 max-w-prose text-base leading-relaxed text-pretty [overflow-wrap:anywhere]">
                   {item.summary}
                 </p>
                 <ResourceTags tags={displayTags} title={item.title} />
@@ -152,7 +152,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(
-                  'inline-flex min-h-10 items-center gap-2 justify-self-start font-mono text-sm font-semibold whitespace-nowrap lg:justify-self-end',
+                  'inline-flex min-h-10 items-center gap-2 justify-self-start font-sans text-sm font-semibold whitespace-nowrap lg:justify-self-end',
                   featured
                     ? 'bg-primary text-primary-foreground hover:bg-primary/90 rounded-md px-4 py-3'
                     : 'text-primary underline-offset-4 hover:underline lg:text-lg',
@@ -197,7 +197,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
         </div>
         <Link
           href="/faq#contribute"
-          className="text-primary inline-flex items-center gap-2 font-mono text-sm hover:underline"
+          className="text-primary inline-flex items-center gap-2 font-sans text-sm hover:underline"
         >
           Share a resource <ArrowUpRight className="size-4" aria-hidden="true" />
         </Link>

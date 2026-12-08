@@ -90,7 +90,7 @@ export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Search resources"
             disabled={pending}
-            className="border-input bg-background text-foreground placeholder:text-muted-foreground h-14 w-full rounded-md border pr-14 pl-20 font-mono text-base outline-offset-4 disabled:opacity-60 sm:h-15 sm:text-lg"
+            className="border-input bg-background text-foreground placeholder:text-muted-foreground h-14 w-full rounded-md border pr-14 pl-20 font-sans text-base outline-offset-4 disabled:opacity-60 sm:h-15 sm:text-lg"
           />
           <Button
             id="search-submit"
@@ -112,7 +112,7 @@ export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }
           <label
             id="category-label"
             htmlFor="category-filter"
-            className="relative -top-1.5 mb-2 block pl-2 font-mono text-sm font-medium sm:text-lg/6"
+            className="relative -top-1.5 mb-2 block pl-2 font-sans text-sm font-medium sm:text-lg/6"
           >
             Category
           </label>
@@ -129,7 +129,7 @@ export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }
             <SelectTrigger
               id="category-filter"
               aria-labelledby="category-label"
-              className="border-input h-14 px-5 font-mono text-base sm:h-15 sm:text-lg"
+              className="border-input h-14 px-5 font-sans text-base sm:h-15 sm:text-lg"
             >
               <SelectValue placeholder="All resources" />
             </SelectTrigger>
@@ -147,7 +147,7 @@ export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }
           <label
             id="technology-label"
             htmlFor="technology-filter"
-            className="relative -top-1.5 mb-2 block pl-1 font-mono text-sm font-medium sm:text-lg/6"
+            className="relative -top-1.5 mb-2 block pl-1 font-sans text-sm font-medium sm:text-lg/6"
           >
             Technology
           </label>
@@ -169,7 +169,7 @@ export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }
       </div>
       {active && (
         <div
-          className="mt-5 flex flex-wrap items-center gap-2 font-mono text-xs"
+          className="mt-5 flex flex-wrap items-center gap-2 font-sans text-xs"
           aria-label="Active filters"
         >
           {searchParams.get('q') && (
@@ -183,7 +183,7 @@ export function AwsomeSearchForm({ categories, tags: options, clearFiltersHref }
               size="sm"
               type="button"
               disabled={pending}
-              className="h-8 font-mono text-xs"
+              className="h-8 font-sans text-xs"
               onClick={() => {
                 const next = tags.filter((value) => value !== tag);
                 setTags(next);
