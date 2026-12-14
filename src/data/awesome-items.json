@@ -2405,5 +2405,15 @@
       "MySQL"
     ],
     "description": "MIT-licensed foundation with tenant-scoped access, role-based permissions, subscriptions, a shared admin shell and pluggable business cores. Includes example cores and optional AI and MCP capabilities."
+  },
+  {
+    "title": "Orkas",
+    "summary": "Open-source desktop workspace that coordinates AI agents with project files and instructions to prepare code changes and documentation.",
+    "url": "https://orkas.ai/?source=gh_awesomelists",
+    "addedAt": "2026-12-14T04:15:01Z",
+    "category": "Developer Tool",
+    "tags": [
+      "Electron"
+    ]
   }
 ]
