@@ -90,7 +90,14 @@
     "url": "https://github.com/vercel/nextjs-subscription-payments",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["PostgreSQL", "Stripe", "Supabase", "Next.js", "Docker", "Vercel"]
+    "tags": [
+      "PostgreSQL",
+      "Stripe",
+      "Supabase",
+      "Next.js",
+      "Docker",
+      "Vercel"
+    ]
   },
   {
     "title": "QuickStart",
@@ -98,7 +105,16 @@
     "url": "https://www.quickstartjs.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Stripe", "Supabase", "OpenAI", "Tailwind", "DaisyUI", "Resend", "Plausible", "Zod"]
+    "tags": [
+      "Stripe",
+      "Supabase",
+      "OpenAI",
+      "Tailwind",
+      "DaisyUI",
+      "Resend",
+      "Plausible",
+      "Zod"
+    ]
   },
   {
     "title": "StartupBolt",
@@ -248,7 +264,14 @@
     "url": "https://saasstarter.work",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "DaisyUI", "PostgreSQL", "SvelteKit", "Stripe", "Supabase"]
+    "tags": [
+      "Tailwind CSS",
+      "DaisyUI",
+      "PostgreSQL",
+      "SvelteKit",
+      "Stripe",
+      "Supabase"
+    ]
   },
   {
     "title": "SaasRock | The Remix B2B SaaS Boilerplate",
@@ -352,7 +375,14 @@
     "url": "https://github.com/openkoda/openkoda",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["GraalVM", "Java", "PostgreSQL", "Spring Boot", "JavaScript", "Hibernate"]
+    "tags": [
+      "GraalVM",
+      "Java",
+      "PostgreSQL",
+      "Spring Boot",
+      "JavaScript",
+      "Hibernate"
+    ]
   },
   {
     "title": "Achromatic SaaS Starter Kit",
@@ -429,7 +459,12 @@
     "url": "https://www.saasforge.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["React.js", "PostgreSQL", "Python", "Bootstrap"]
+    "tags": [
+      "React.js",
+      "PostgreSQL",
+      "Python",
+      "Bootstrap"
+    ]
   },
   {
     "title": "fullstackhero .NET 7 WebAPI Boilerplate",
@@ -494,7 +529,11 @@
     "url": "https://compose101.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Jetpack Compose", "RevenueCat", "Kotlin"]
+    "tags": [
+      "Jetpack Compose",
+      "RevenueCat",
+      "Kotlin"
+    ]
   },
   {
     "title": "Jumpstart Pro",
@@ -502,7 +541,13 @@
     "url": "https://jumpstartrails.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Ruby on Rails", "Tailwind CSS", "Turbo", "Hotwire", "Node.js"]
+    "tags": [
+      "Ruby on Rails",
+      "Tailwind CSS",
+      "Turbo",
+      "Hotwire",
+      "Node.js"
+    ]
   },
   {
     "title": "Boilerplate Node.js Application with Authentication APIs and Swagger Documentation",
@@ -510,7 +555,11 @@
     "url": "https://github.com/umar0645/nodejs-sequelize-auth-boilerplate-with-swagger",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Node.js", "Sequelize", "Swagger"]
+    "tags": [
+      "Node.js",
+      "Sequelize",
+      "Swagger"
+    ]
   },
   {
     "title": "NuxtStarterAI",
@@ -518,7 +567,12 @@
     "url": "https://nuxtstarter.ai",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Node.js", "Vue.js", "Nuxt.js", "JavaScript"]
+    "tags": [
+      "Node.js",
+      "Vue.js",
+      "Nuxt.js",
+      "JavaScript"
+    ]
   },
   {
     "title": "next-supabase-stripe-starter",
@@ -526,7 +580,15 @@
     "url": "https://github.com/KolbySisk/next-supabase-stripe-starter",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Stripe", "Supabase", "ShadCN", "Next.js", "React.js", "Vercel"]
+    "tags": [
+      "Tailwind CSS",
+      "Stripe",
+      "Supabase",
+      "ShadCN",
+      "Next.js",
+      "React.js",
+      "Vercel"
+    ]
   },
   {
     "title": "SaaS Boilerplate",
@@ -571,7 +633,14 @@
     "url": "https://rapidsaas.dev",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Alpine.js", "Tailwind CSS", "FilamentPHP", "Livewire", "Laravel Cashier", "Laravel"]
+    "tags": [
+      "Alpine.js",
+      "Tailwind CSS",
+      "FilamentPHP",
+      "Livewire",
+      "Laravel Cashier",
+      "Laravel"
+    ]
   },
   {
     "title": "SaaS Boilerplate by Apptension",
@@ -579,7 +648,16 @@
     "url": "https://www.apptension.com/saas-boilerplate",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["OpenAI", "AWS", "Stripe", "TypeScript", "Django", "React.js", "Contentful", "Python"]
+    "tags": [
+      "OpenAI",
+      "AWS",
+      "Stripe",
+      "TypeScript",
+      "Django",
+      "React.js",
+      "Contentful",
+      "Python"
+    ]
   },
   {
     "title": "NextStarterAI",
@@ -587,7 +665,15 @@
     "url": "https://nextstarter.ai",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Stripe", "Next.js", "Express.js", "React.js", "Node.js", "MongoDB"]
+    "tags": [
+      "Tailwind CSS",
+      "Stripe",
+      "Next.js",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "MongoDB"
+    ]
   },
   {
     "title": "KAppMaker",
@@ -653,7 +739,13 @@
     "url": "https://github.com/Salable/nextjs-with-salable",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "ESLint", "Prisma ORM", "Next.js", "Auth.js"]
+    "tags": [
+      "Tailwind CSS",
+      "ESLint",
+      "Prisma ORM",
+      "Next.js",
+      "Auth.js"
+    ]
   },
   {
     "title": "Volca SaaS Boilerplate and Starter Kit",
@@ -680,7 +772,11 @@
     "url": "https://wppb.me/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["WordPress", "PHP", "WP CLI"]
+    "tags": [
+      "WordPress",
+      "PHP",
+      "WP CLI"
+    ]
   },
   {
     "title": "SaaS Startup Kit for Golang",
@@ -688,7 +784,12 @@
     "url": "https://saasstartupkit.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Bootstrap", "AWS Serverless", "GitLab CI/CD", "Golang"]
+    "tags": [
+      "Bootstrap",
+      "AWS Serverless",
+      "GitLab CI/CD",
+      "Golang"
+    ]
   },
   {
     "title": "Quapp",
@@ -696,7 +797,13 @@
     "url": "https://www.quapp.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Stripe", "Express.js", "React.js", "Node.js", "MongoDB"]
+    "tags": [
+      "Stripe",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "MongoDB"
+    ]
   },
   {
     "title": "Bullet Train",
@@ -788,7 +895,10 @@
     "url": "https://ionic-template.com",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Ionic Framework", "JavaScript"]
+    "tags": [
+      "Ionic Framework",
+      "JavaScript"
+    ]
   },
   {
     "title": "Shipped — Next.js Startup Boilerplate",
@@ -870,7 +980,14 @@
     "url": "https://www.directorykit.xyz/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Lemon Squeezy", "Stripe", "TypeScript", "Prisma ORM", "Next.js"]
+    "tags": [
+      "Tailwind CSS",
+      "Lemon Squeezy",
+      "Stripe",
+      "TypeScript",
+      "Prisma ORM",
+      "Next.js"
+    ]
   },
   {
     "title": "Sjabloon",
@@ -878,7 +995,12 @@
     "url": "https://www.getsjabloon.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Ruby on Rails", "Tailwind CSS", "SMTP", "PostgreSQL"]
+    "tags": [
+      "Ruby on Rails",
+      "Tailwind CSS",
+      "SMTP",
+      "PostgreSQL"
+    ]
   },
   {
     "title": "Turbojet",
@@ -968,7 +1090,13 @@
     "url": "https://supawrapper.com",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tamagui", "OpenAI", "Adapty", "Supabase", "React Native"]
+    "tags": [
+      "Tamagui",
+      "OpenAI",
+      "Adapty",
+      "Supabase",
+      "React Native"
+    ]
   },
   {
     "title": "Breakneck",
@@ -1012,7 +1140,12 @@
     "url": "https://thesaasfactory.dev",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Next.js", "TypeScript", "Prisma ORM"]
+    "tags": [
+      "Tailwind CSS",
+      "Next.js",
+      "TypeScript",
+      "Prisma ORM"
+    ]
   },
   {
     "title": "Open SaaS",
@@ -1020,7 +1153,13 @@
     "url": "https://opensaas.sh/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["JavaScript", "Express.js", "React.js", "Node.js", "MongoDB"]
+    "tags": [
+      "JavaScript",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "MongoDB"
+    ]
   },
   {
     "title": "OneMix Remix Boilerplate by SaaS King",
@@ -1083,7 +1222,14 @@
     "url": "https://launchfast.pro/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Stripe", "Playwright", "Docker", "Remix", "GitHub Actions", "Vitest"]
+    "tags": [
+      "Stripe",
+      "Playwright",
+      "Docker",
+      "Remix",
+      "GitHub Actions",
+      "Vitest"
+    ]
   },
   {
     "title": "StartKit.AI",
@@ -1219,7 +1365,12 @@
     "url": "https://djaodjin.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Stripe", "Django", "Python", "API"]
+    "tags": [
+      "Stripe",
+      "Django",
+      "Python",
+      "API"
+    ]
   },
   {
     "title": "Swift Maker",
@@ -1227,7 +1378,12 @@
     "url": "https://swiftmaker.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["SwiftUI", "Swift", "Fastlane", "Vapor"]
+    "tags": [
+      "SwiftUI",
+      "Swift",
+      "Fastlane",
+      "Vapor"
+    ]
   },
   {
     "title": "Next.js SaaS Starter Kit",
@@ -1342,7 +1498,13 @@
     "url": "https://codecanyon.net/item/saasweb-laravel-58-vue-saas-starter-kit/24302103",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["SQL", "PHP", "Vue.js", "JavaScript", "Laravel"]
+    "tags": [
+      "SQL",
+      "PHP",
+      "Vue.js",
+      "JavaScript",
+      "Laravel"
+    ]
   },
   {
     "title": "Electrik",
@@ -1350,7 +1512,12 @@
     "url": "https://github.com/electrikhq/electrik",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "electrik/slate", "Livewire", "Laravel"]
+    "tags": [
+      "Tailwind CSS",
+      "electrik/slate",
+      "Livewire",
+      "Laravel"
+    ]
   },
   {
     "title": "Ionstarter",
@@ -1358,7 +1525,13 @@
     "url": "https://ionstarter.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Angular", "Firebase", "SQLite", "Ionic Framework", "Capacitor"]
+    "tags": [
+      "Angular",
+      "Firebase",
+      "SQLite",
+      "Ionic Framework",
+      "Capacitor"
+    ]
   },
   {
     "title": "Enterprise SaaS Starter Kit",
@@ -1388,7 +1561,14 @@
     "url": "https://enferno.io/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Redis", "SQLAlchemy", "Celery", "Docker", "Flask", "Python"]
+    "tags": [
+      "Redis",
+      "SQLAlchemy",
+      "Celery",
+      "Docker",
+      "Flask",
+      "Python"
+    ]
   },
   {
     "title": "Artiplate",
@@ -1396,7 +1576,12 @@
     "url": "https://artiplate.co/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["PHP", "JavaScript", "MySQL", "Laravel"]
+    "tags": [
+      "PHP",
+      "JavaScript",
+      "MySQL",
+      "Laravel"
+    ]
   },
   {
     "title": "SaaS Starter: A SvelteKit Boilerplate/Template",
@@ -1421,7 +1606,15 @@
     "url": "https://appliful.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Stripe", "Supabase", "ShadCN", "Next.js", "Replicate", "Node.js"]
+    "tags": [
+      "Tailwind CSS",
+      "Stripe",
+      "Supabase",
+      "ShadCN",
+      "Next.js",
+      "Replicate",
+      "Node.js"
+    ]
   },
   {
     "title": "SaaS Pegasus",
@@ -1453,7 +1646,12 @@
     "url": "https://www.flutterboilerplate.com",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Firebase", "Admob", "Flutter", "RevenueCat"]
+    "tags": [
+      "Firebase",
+      "Admob",
+      "Flutter",
+      "RevenueCat"
+    ]
   },
   {
     "title": "supastarter",
@@ -1513,7 +1711,12 @@
     "url": "https://larafast.com",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["PHP", "JavaScript", "MySQL", "Laravel"]
+    "tags": [
+      "PHP",
+      "JavaScript",
+      "MySQL",
+      "Laravel"
+    ]
   },
   {
     "title": "SaaS Template",
@@ -1521,7 +1724,14 @@
     "url": "https://react-saas.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "ESLint", "TypeScript", "ShadCN", "React.js", "Node.js"]
+    "tags": [
+      "Tailwind CSS",
+      "ESLint",
+      "TypeScript",
+      "ShadCN",
+      "React.js",
+      "Node.js"
+    ]
   },
   {
     "title": "Graphile Starter",
@@ -1594,7 +1804,13 @@
     "url": "https://pastaduck.gumroad.com/l/chbnv",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["MySQL", "Stripe", "JavaScript", "Laravel", "React.js"]
+    "tags": [
+      "MySQL",
+      "Stripe",
+      "JavaScript",
+      "Laravel",
+      "React.js"
+    ]
   },
   {
     "title": "SaaS Starter",
@@ -1642,7 +1858,11 @@
     "url": "https://aspnetzero.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["C#", "ASP.NET", "Visual Studio"]
+    "tags": [
+      "C#",
+      "ASP.NET",
+      "Visual Studio"
+    ]
   },
   {
     "title": "Modern MERN",
@@ -1673,7 +1893,12 @@
     "url": "https://streamlinelaravel.com",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Lemon Squeezy", "Filepond", "Laravel"]
+    "tags": [
+      "Tailwind CSS",
+      "Lemon Squeezy",
+      "Filepond",
+      "Laravel"
+    ]
   },
   {
     "title": "SaaSBold V1.3.x",
@@ -1740,7 +1965,15 @@
     "url": "https://saaskit.one/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "PostgreSQL", "Stripe", "Prisma ORM", "Next.js", "React.js", "Node.js"]
+    "tags": [
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Stripe",
+      "Prisma ORM",
+      "Next.js",
+      "React.js",
+      "Node.js"
+    ]
   },
   {
     "title": "Autostrada",
@@ -1748,7 +1981,16 @@
     "url": "https://autostrada.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Chi", "MySQL", "PostgreSQL", "Golang", "SQLite", "Flow", "HttpRouter", "Gorilla Mux"]
+    "tags": [
+      "Chi",
+      "MySQL",
+      "PostgreSQL",
+      "Golang",
+      "SQLite",
+      "Flow",
+      "HttpRouter",
+      "Gorilla Mux"
+    ]
   },
   {
     "title": "Native Express - React Native Boilerplate for Web Developers",
@@ -1776,7 +2018,14 @@
     "url": "https://horizon-ui.com/boilerplate",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Stripe", "JavaScript", "Express.js", "React.js", "Node.js", "MongoDB"]
+    "tags": [
+      "Stripe",
+      "JavaScript",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "MongoDB"
+    ]
   },
   {
     "title": "Django Rocket",
@@ -1784,7 +2033,13 @@
     "url": "https://github.com/ernestofgonzalez/djangorocket",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Stripe", "Whitenoise", "Django", "Python"]
+    "tags": [
+      "Tailwind CSS",
+      "Stripe",
+      "Whitenoise",
+      "Django",
+      "Python"
+    ]
   },
   {
     "title": "BuilderKit",
@@ -1814,7 +2069,12 @@
     "url": "https://www.marblism.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Next.js", "OpenAI API", "AWS S3", "Mailjet"]
+    "tags": [
+      "Next.js",
+      "OpenAI API",
+      "AWS S3",
+      "Mailjet"
+    ]
   },
   {
     "title": "Wave",
@@ -1822,7 +2082,12 @@
     "url": "https://devdojo.com/wave",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Alpine.js", "Tailwind CSS", "Livewire", "Laravel"]
+    "tags": [
+      "Alpine.js",
+      "Tailwind CSS",
+      "Livewire",
+      "Laravel"
+    ]
   },
   {
     "title": "AIO - React Native & Next Template",
@@ -1856,7 +2121,14 @@
     "url": "https://saasphere.dev",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Next.js", "Express.js", "React.js", "Node.js", "MongoDB"]
+    "tags": [
+      "Tailwind CSS",
+      "Next.js",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "MongoDB"
+    ]
   },
   {
     "title": "SvelteLaunch",
@@ -1894,7 +2166,14 @@
     "url": "https://nextjsdirectory.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Stripe", "TypeScript", "Supabase", "Clerk", "Next.js"]
+    "tags": [
+      "Tailwind CSS",
+      "Stripe",
+      "TypeScript",
+      "Supabase",
+      "Clerk",
+      "Next.js"
+    ]
   },
   {
     "title": "Laravel Spark",
@@ -1902,7 +2181,16 @@
     "url": "https://spark.laravel.com",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["PHP", "Vue.js", "Stripe", "Bootstrap", "Laravel", "Blade", "Paddle", "InertiaJS"]
+    "tags": [
+      "PHP",
+      "Vue.js",
+      "Stripe",
+      "Bootstrap",
+      "Laravel",
+      "Blade",
+      "Paddle",
+      "InertiaJS"
+    ]
   },
   {
     "title": "Underscores",
@@ -1910,7 +2198,11 @@
     "url": "https://underscores.me/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["WordPress", "PHP", "JavaScript"]
+    "tags": [
+      "WordPress",
+      "PHP",
+      "JavaScript"
+    ]
   },
   {
     "title": "Multi-tenant SaaS boilerplate for Laravel",
@@ -1918,7 +2210,14 @@
     "url": "https://tenancyforlaravel.com/saas-boilerplate/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Alpine.js", "Tailwind CSS", "Livewire", "Nova", "Cashier", "Laravel"]
+    "tags": [
+      "Alpine.js",
+      "Tailwind CSS",
+      "Livewire",
+      "Nova",
+      "Cashier",
+      "Laravel"
+    ]
   },
   {
     "title": "FastestEngineer",
@@ -1976,7 +2275,14 @@
     "url": "https://syndrom.io/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Angular", "Firebase", "PostgreSQL", "Stripe", "Prisma ORM", "NestJS"]
+    "tags": [
+      "Angular",
+      "Firebase",
+      "PostgreSQL",
+      "Stripe",
+      "Prisma ORM",
+      "NestJS"
+    ]
   },
   {
     "title": "Serverless SaaS - A React SaaS Boilerplate",
@@ -2003,7 +2309,14 @@
     "url": "https://thedevstarter.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "Google Authentication", "Stripe", "Django", "Next.js", "Django Ninja"]
+    "tags": [
+      "Tailwind CSS",
+      "Google Authentication",
+      "Stripe",
+      "Django",
+      "Next.js",
+      "Django Ninja"
+    ]
   },
   {
     "title": "Launchnow: Distribution first SaaS boilerplate",
@@ -2011,7 +2324,14 @@
     "url": "https://www.launchnow.pro/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "PostgreSQL", "SvelteKit", "Prisma ORM", "NestJS", "OpenAPI"]
+    "tags": [
+      "Tailwind CSS",
+      "PostgreSQL",
+      "SvelteKit",
+      "Prisma ORM",
+      "NestJS",
+      "OpenAPI"
+    ]
   },
   {
     "title": "Robuste",
@@ -2019,7 +2339,14 @@
     "url": "https://robuste.dev",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Firebase", "Appwrite", "Convex", "TypeScript", "Supabase", "JavaScript"]
+    "tags": [
+      "Firebase",
+      "Appwrite",
+      "Convex",
+      "TypeScript",
+      "Supabase",
+      "JavaScript"
+    ]
   },
   {
     "title": "StartFast",
@@ -2027,7 +2354,13 @@
     "url": "https://startfast.cc",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Tailwind CSS", "PostgreSQL", "Stripe", "Supabase", "Next.js"]
+    "tags": [
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Stripe",
+      "Supabase",
+      "Next.js"
+    ]
   },
   {
     "title": "Rocket SaaS Boilerplate",
@@ -2052,7 +2385,15 @@
     "url": "https://launchyourapp.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["NativeWind", "OpenAI", "Sentry", "Supabase", "RevenueCat", "Expo", "React Native"]
+    "tags": [
+      "NativeWind",
+      "OpenAI",
+      "Sentry",
+      "Supabase",
+      "RevenueCat",
+      "Expo",
+      "React Native"
+    ]
   },
   {
     "title": "Bedrock",
@@ -2110,7 +2451,13 @@
     "url": "https://OpenSaaS.sh/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["JavaScript", "Express.js", "React.js", "Node.js", "MongoDB"]
+    "tags": [
+      "JavaScript",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "MongoDB"
+    ]
   },
   {
     "title": "Ready SaaS",
@@ -2176,7 +2523,15 @@
     "url": "https://pysaas.io/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Firebase", "Reflex", "SQLite", "Supabase", "Next.js", "Python", "Google Analytics"]
+    "tags": [
+      "Firebase",
+      "Reflex",
+      "SQLite",
+      "Supabase",
+      "Next.js",
+      "Python",
+      "Google Analytics"
+    ]
   },
   {
     "title": "Nodewood - Node.js & Vue.js SaaS Boilerplate & Starter Kit",
@@ -2225,7 +2580,13 @@
     "url": "https://www.advantch.com/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["OpenAI", "Stripe", "Django", "React.js", "InertiaJS"]
+    "tags": [
+      "OpenAI",
+      "Stripe",
+      "Django",
+      "React.js",
+      "InertiaJS"
+    ]
   },
   {
     "title": "Django SaaS Boilerplate",
@@ -2299,7 +2660,14 @@
     "url": "https://www.rocket-launch.dev/",
     "addedAt": "2024-12-16T10:17:51Z",
     "category": "SaaS Boilerplate",
-    "tags": ["Stripe", "TypeScript", "Prisma ORM", "Clerk", "Supabase", "Next.js"]
+    "tags": [
+      "Stripe",
+      "TypeScript",
+      "Prisma ORM",
+      "Clerk",
+      "Supabase",
+      "Next.js"
+    ]
   },
   {
     "title": "extro",
@@ -2357,7 +2725,11 @@
     "url": "https://flisk.sh",
     "addedAt": "2026-10-26T09:34:42Z",
     "category": "Developer Tool",
-    "tags": ["TypeScript", "Node.js", "Bun"]
+    "tags": [
+      "TypeScript",
+      "Node.js",
+      "Bun"
+    ]
   },
   {
     "title": "supastack",
@@ -2415,5 +2787,19 @@
     "tags": [
       "Electron"
     ]
+  },
+  {
+    "title": "MaxGrowth AI Crawler Checker",
+    "summary": "Free no-signup checker for robots.txt rules across 22 AI crawlers and /llms.txt availability, paired with a zero-dependency MIT Python 3 CLI.",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "addedAt": "2026-12-16T14:00:02Z",
+    "category": "Developer Tool",
+    "tags": [
+      "SEO",
+      "AI",
+      "Python",
+      "CLI"
+    ],
+    "description": "Tests whether 22 AI search and training bots (including GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, and Google-Extended) are allowed by a site's robots.txt and checks /llms.txt reachability. Includes an open-source MIT CLI (github.com/Pocketaigc/ai-crawler-robots-audit) for CI and bulk domain audits."
   }
 ]
