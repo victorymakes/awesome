@@ -2415,5 +2415,14 @@
     "tags": [
       "Electron"
     ]
+  },
+  {
+    "title": "Magic Hour",
+    "summary": "AI video, image, and audio generation platform with REST API, Node/Python/Go/Rust SDKs, and a hosted MCP server for developers.",
+    "url": "https://magichour.ai/",
+    "addedAt": "2026-12-17T20:04:08Z",
+    "category": "Developer Tool",
+    "tags": ["TypeScript", "Python", "AI", "MCP"],
+    "description": "Browser-based AI media creation platform and developer API (docs.magichour.ai) for text-to-video, image-to-video, lip sync, AI image editing, and voice generation, with official SDKs and a Streamable HTTP MCP server (magichour.ai/mcp)."
   }
 ]
