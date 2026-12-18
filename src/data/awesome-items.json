@@ -2415,5 +2415,17 @@
     "tags": [
       "Electron"
     ]
+  },
+  {
+    "title": "Health Vietnam",
+    "summary": "Evidence-based clinical & WHO Asia-Pacific nutrition toolkit for AI agents: 5 installable SKILL.md playbooks, a zero-auth Remote MCP server (https://healthvietnam.com/mcp), 16 calculators, and a 15-language GitHub directory.",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "addedAt": "2026-12-16T07:35:00Z",
+    "category": "Developer Tool",
+    "tags": [
+      "MCP",
+      "Claude",
+      "OpenAPI"
+    ]
   }
 ]
