@@ -189,6 +189,9 @@ Have questions or suggestions? Feel free to:
 - Open an issue on GitHub
 - Submit a pull request with improvements
 
+If AwesomeLists saved you some searching, a ⭐ on [GitHub](https://github.com/victorymakes/awesome)
+helps other builders find it. Telling a friend works just as well.
+
 ## 🔗 Related Projects
 
 - [LaunchSaaS](https://launchsaas.org/) - A production-ready SaaS starter kit

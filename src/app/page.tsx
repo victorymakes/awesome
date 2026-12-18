@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { ArrowRight, ArrowUpRight, SearchX } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, SearchX, Star } from 'lucide-react';
 import { AwsomeSearchForm } from '@/components/awsome-search-form';
 import { AwsomePagination } from '@/components/awsome-pagination';
 import { Button } from '@/components/ui/button';
@@ -8,6 +8,7 @@ import { CatalogSort } from '@/components/catalog-sort';
 import { ResourceTags } from '@/components/resource-tags';
 import { awsomeService } from '@/service/awsome-service';
 import { cn } from '@/lib/utils';
+import { configuration } from '@/configuration/site';
 import { catalogSort, FEATURED_RESOURCE_URL, validCatalogSeed } from '@/lib/catalog';
 
 type Parameters = Record<string, string | string[] | undefined>;
@@ -82,6 +83,13 @@ export default async function Home({ searchParams }: { searchParams: Promise<Par
           Discover <span className="text-primary font-bold tabular-nums">{allItems.length}</span>{' '}
           curated SaaS boilerplates and developer tools.
         </p>
+        <div className="relative z-10 mt-6 sm:mt-8">
+          <Button asChild variant="outline" size="lg" className="font-sans">
+            <a href={configuration.repository} target="_blank" rel="noopener noreferrer">
+              <Star aria-hidden="true" /> Star on GitHub
+            </a>
+          </Button>
+        </div>
       </section>
       <AwsomeSearchForm categories={categories} tags={tags} clearFiltersHref={clearFiltersHref} />
       <div

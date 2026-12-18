@@ -4,6 +4,7 @@ export const configuration = {
     'Discover curated SaaS boilerplates, templates, libraries, and developer tools for your next project.',
   language: 'en',
   author: 'Victory',
+  repository: 'https://github.com/victorymakes/awesome',
   theme: 'system',
   logo: 'logo.png',
   socialBanner: 'banner.png',
