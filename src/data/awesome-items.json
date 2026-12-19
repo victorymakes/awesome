@@ -2417,12 +2417,28 @@
     ]
   },
   {
+    "title": "Health Vietnam",
+    "summary": "Evidence-based clinical & WHO Asia-Pacific nutrition toolkit for AI agents: 5 installable SKILL.md playbooks, a zero-auth Remote MCP server (https://healthvietnam.com/mcp), 16 calculators, and a 15-language GitHub directory.",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "addedAt": "2026-12-16T07:35:00Z",
+    "category": "Developer Tool",
+    "tags": [
+      "MCP",
+      "Claude",
+      "OpenAPI"
+    ]
+  },
+  {
     "title": "Magic Hour",
     "summary": "AI video, image, and audio generation platform with REST API, Node/Python/Go/Rust SDKs, and a hosted MCP server for developers.",
     "url": "https://magichour.ai/",
     "addedAt": "2026-12-17T20:04:08Z",
     "category": "Developer Tool",
-    "tags": ["TypeScript", "Python", "AI", "MCP"],
+    "tags": [
+      "TypeScript",
+      "Python",
+      "REST API"
+    ],
     "description": "Browser-based AI media creation platform and developer API (docs.magichour.ai) for text-to-video, image-to-video, lip sync, AI image editing, and voice generation, with official SDKs and a Streamable HTTP MCP server (magichour.ai/mcp)."
   }
 ]

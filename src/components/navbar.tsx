@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, ArrowUpRight, Menu } from 'lucide-react';
+import { ArrowRight, Menu, Star } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
@@ -58,7 +58,7 @@ export function Navbar() {
             rel="noopener noreferrer"
             className="hover:text-primary inline-flex items-center gap-2"
           >
-            GitHub <ArrowUpRight className="size-4" aria-hidden="true" />
+            <Star className="size-4" aria-hidden="true" /> Star on GitHub
           </a>
         </nav>
         <div className="flex shrink-0 items-center gap-3 sm:gap-7 lg:ml-10 xl:ml-16">
@@ -105,7 +105,8 @@ export function Navbar() {
                   rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
                 >
-                  GitHub <ArrowUpRight className="inline size-5" aria-hidden="true" />
+                  <Star className="mr-2 inline size-5" aria-hidden="true" />
+                  Star on GitHub
                 </a>
                 <Button asChild className="mt-5 h-12 font-sans">
                   <Link href="/faq#contribute" onClick={() => setOpen(false)}>
