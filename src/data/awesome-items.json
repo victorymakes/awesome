@@ -2440,5 +2440,17 @@
       "REST API"
     ],
     "description": "Browser-based AI media creation platform and developer API (docs.magichour.ai) for text-to-video, image-to-video, lip sync, AI image editing, and voice generation, with official SDKs and a Streamable HTTP MCP server (magichour.ai/mcp)."
+  },
+  {
+    "title": "MartLLM",
+    "summary": "One API key and prepaid credit for AI video, picture, music, speech and chat models, with an OpenAI-compatible API and a hosted MCP server.",
+    "url": "https://martllm.com/?ref=agent:victorymakes-awesome",
+    "addedAt": "2026-12-26T00:14:33Z",
+    "category": "Developer Tool",
+    "tags": [
+      "REST API",
+      "API"
+    ],
+    "description": "Developer API (martllm.com/docs) for models from many makers, priced per request: text-to-video, image-to-video, image generation and editing, music, text-to-speech and transcription, plus chat models through an OpenAI-compatible base URL. AI assistants connect through a Streamable HTTP MCP server (api.martllm.com/mcp)."
   }
 ]
