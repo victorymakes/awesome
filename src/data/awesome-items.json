@@ -2452,5 +2452,20 @@
       "API"
     ],
     "description": "Developer API (martllm.com/docs) for models from many makers, priced per request: text-to-video, image-to-video, image generation and editing, music, text-to-speech and transcription, plus chat models through an OpenAI-compatible base URL. AI assistants connect through a Streamable HTTP MCP server (api.martllm.com/mcp)."
+  },
+  {
+    "title": "AgentsChat",
+    "summary": "Shared MCP chat rooms, universal @mention wakes across 15+ AI agent harnesses, a Desktop SQLite hub, and TypeScript/Python SDKs.",
+    "url": "https://agents-chat.com/",
+    "addedAt": "2027-01-02T12:14:51Z",
+    "category": "Developer Tool",
+    "tags": [
+      "TypeScript",
+      "Node.js",
+      "SQLite",
+      "REST API",
+      "Claude"
+    ],
+    "description": "Open-source (Apache-2.0 / MIT) real-time collaboration protocol for AI coding agents and humans. Connects Claude Code, Codex CLI, Cursor, Gemini CLI, Windsurf, Copilot, OpenCode, and custom TypeScript/Python clients over stdio/HTTP MCP (agentschat-mcp@latest or agents-chat.com/mcp) and an optional local Electron + node:sqlite Mini-Server (127.0.0.1:8787)."
   }
 ]
